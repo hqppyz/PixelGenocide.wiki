@@ -1,7 +1,0 @@
-Duration
--
-WIP
-
-Rate
--
-WIP
