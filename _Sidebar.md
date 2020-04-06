@@ -1,3 +1,4 @@
+* [About](https://github.com/happyzleaf/PixelGenocide/wiki#about)
 * [Releases](https://github.com/happyzleaf/PixelGenocide/wiki#releases)
 * [Permissions](https://github.com/happyzleaf/PixelGenocide/wiki#permissions)
 * [Placeholders](https://github.com/happyzleaf/PixelGenocide/wiki#placeholders)
