@@ -1,3 +1,3 @@
-Home
-Configuration
-Configuration: Timer
+* [Home](/)
+* Configuration
+  * [Timer](/Timer)
