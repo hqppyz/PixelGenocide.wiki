@@ -1,4 +1,5 @@
-* [Home](https://github.com/happyzleaf/PixelGenocide/wiki/)
-* Configuration
-  * [Timer Duration](https://github.com/happyzleaf/PixelGenocide/wiki/Timer#duration)
-  * [Timer Rate](https://github.com/happyzleaf/PixelGenocide/wiki/Timer#rate)
+* [Conditions](https://github.com/happyzleaf/PixelGenocide/wiki/Conditions)
+* [Timer](https://github.com/happyzleaf/PixelGenocide/wiki/Timer#duration)
+  * [Duration](https://github.com/happyzleaf/PixelGenocide/wiki/Timer#duration)
+  * [Rate](https://github.com/happyzleaf/PixelGenocide/wiki/Timer#rate)
+* [Broadcast](https://github.com/happyzleaf/PixelGenocide/wiki/Broadcast)
