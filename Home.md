@@ -1,3 +1,8 @@
+## About
+PixelGenocide is a [Sponge](https://www.spongepowered.org/) plugin that helps your [Reforged](https://reforged.gg/) server run a bit faster by unloading some useless pokémon around the world.
+<br>This wiki was created to help server owners with the setup, but most of them won't need any special guide as the plugin is pretty much "install and go". You can however modify it pretty heavily to do exactly what you need.
+<br>The plugin was created by [happyz](https://github.com/happyzleaf) and is still maintained today.
+
 ## Releases
 Find the releases in the [<img src="https://ore.spongepowered.org/assets/images/ec590068732fb011ccf710416f2c7c0a-ore-nav.svg" width="16" height="16"> Sponge Ore](https://ore.spongepowered.org/happyzlife/PixelGenocide/versions) thread.
 
