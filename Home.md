@@ -13,7 +13,7 @@ Command | Permission | Usage
 --- | --- | ---
 `/pixelgenocide wipe` | `pixelgenocide.command.wipepokemon` | Removes any excessive pokémon from all the worlds.
 `/pixelgenocide wipe <worldName>` | `pixelgenocide.command.wipepokemon.<worldName>` | Removes any excessive pokémon from the selected world.
-`NONE` | `pixelgenocide.specialplayer` | Prevents removing pokémon nearby some players.<br>See [withinSpecialPlayer](TODO).
+`NONE` | `pixelgenocide.specialplayer` | Prevents removing pokémon nearby some players.<br>See `withinSpecialPlayer` in [Conditions](https://github.com/happyzleaf/PixelGenocide/wiki/Configuration#conditions).
 
 ## Placeholders
 If [PlaceholderAPI](https://github.com/randombyte-developer/PlaceholderAPI/releases) is downloaded and enabled, PixelGenocide registers a few placeholders to be used by other plugins.
