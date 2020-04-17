@@ -33,7 +33,41 @@ _Defaults are written in **bold**._
 
 ## Timer
 ### Duration
-<br>WIP
+How often PixelGenocide should clean the world. The string is divided into a positive (_long_) integer and a time unit.
+<br>Acceptable time units are `SECONDS`, `MINUTES`, `HOURS` and `DAYS`.
+<br>Examples: `60=SECONDS`, `10=MINUTES`, `2=HOURS`.
+<br>After the specified duration, the plugin will run the inspection and wipe out every non-eligible pokémon. Then, `broadcast.cleaned` will be broadcasted.
 
 ### Rate
-<br>WIP
+How often the `broadcast.timer` message should be broadcasted.
+<br>The rate is a javascript function behind the scenes, taking the remaining seconds (**`s`**) as a parameter.
+<br>
+<br>**Default script**: `s <= 5 ? 1 : s <= 15 ? 5 : s <= 60 ? 30 : s <= 600 ? 300 : s <= 1800 ? 600 : 1800`
+<br>**Explained**:
+```js
+// The function takes a positive integer 's' representing the remaining seconds before the wipe
+// and returns how often the timer should be broadcasted.
+function getRate(var s) {
+  if (s <= 5) { // If remains 5 seconds or less...
+    return 1; // ...broadcast every second. [5s, 4s, 3s, 2s, 1s]
+  } else if (s <= 15) { // Else, if remains 15 seconds or less...
+    return 5; // ...broadcast every 5 seconds. [15s, 10s]
+  } else if (s <= 60) { // Else, if remains 1 minute or less...
+    return 30; // ...broadcast every 30 seconds. [1m, 30s]
+  } else if (s <= 600) { // Else, if remains 10 minutes or less...
+    return 300; // ...broadcast every 5 minutes. [10m, 5m]
+  } else if (s <= 1800) { // Else, if remains 30 minutes or less...
+    return 600; // ..broadcast every 10 minutes. [30m, 20m]
+  } else { // Else...
+    return 1800; // ...broadcast every 30 minutes. [3h, 2h30m, 2h, 1h30m]
+  }
+}
+```
+_Hope this makes sense._
+
+I've prepared a few prebuilt rates below. Hopefully you can find some matching your criteria.
+<br>**Never broadcast** => `0`
+<br>**Broadcast only 1 minute before** => `s == 60 ? 1 : 0`
+<br>**Broadcast only 30 seconds before** => `s == 30 ? 1 : 0`
+<br>**Countdown last 10 seconds** => `s <= 10 ? 1 : 0`
+<br>**Broadcast 10 minutes before, then countdown last 3 seconds** => `(s == 600 || s <= 3) ? 1 : 0`
